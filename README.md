@@ -117,8 +117,6 @@ Notes:
 
 ## AI / assistance
 
-<!-- Fill this in yourself, in your own words. The spec counts false statements here as an academic honesty issue. Cover these three points: -->
-
 - **Did I use AI tools?** Yes, I used Claude 
-- **What I used them for:** I used Claude for debugging and coming up with tests to check the code.
-- **Understanding:** I can understand everything written. 
+- **What I used them for:** I wrote all of the first draft of the EBNF grammar, test files, and the lexer then had Claude come in and double check everything and made sure it followed all the language rules. 
+- **Understanding:** I went through every line and can understand everything written. 
