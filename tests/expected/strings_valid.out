@@ -1,0 +1,13 @@
+STRING "hello"
+NEWLINE \n
+STRING ""
+NEWLINE \n
+STRING "tab\there"
+NEWLINE \n
+STRING "say \"hi\""
+NEWLINE \n
+STRING "back\\slash"
+NEWLINE \n
+STRING "line\n"
+NEWLINE \n
+EOF 

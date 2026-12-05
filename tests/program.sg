@@ -1,0 +1,13 @@
+# Surge example: factorial
+fun fact(n) {
+    if n <= 1 {
+        return 1
+    } else {
+        return n * fact(n - 1)
+    }
+}
+
+let rate = 2.5e-1
+let name = "Surge\n"
+print fact(5)
+print name

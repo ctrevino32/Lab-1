@@ -1,0 +1,5 @@
+INT 0
+INT 42
+INT 100
+NEWLINE \n
+EOF 

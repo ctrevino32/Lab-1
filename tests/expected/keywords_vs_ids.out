@@ -1,0 +1,26 @@
+IF if
+ID iffy
+ID if2
+ID _if
+ID If
+NEWLINE \n
+LET let
+ID letter
+PRINT print
+ID printer
+NEWLINE \n
+FUN fun
+ID funny
+WHILE while
+ID whiled
+RETURN return
+ID returned
+ELSE else
+NEWLINE \n
+TRUE true
+FALSE false
+ID True
+ID x_1
+ID _
+NEWLINE \n
+EOF 

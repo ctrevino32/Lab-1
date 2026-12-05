@@ -1,0 +1,11 @@
+NEWLINE \n
+LET let
+ID x
+ASSIGN =
+INT 2
+NEWLINE \n
+NEWLINE \n
+PRINT print
+ID x
+NEWLINE \n
+EOF 

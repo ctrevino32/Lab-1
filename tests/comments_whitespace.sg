@@ -1,0 +1,4 @@
+# a full-line comment
+let   x	=  2   # trailing comment
+
+   print x
